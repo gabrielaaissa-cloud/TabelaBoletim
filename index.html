@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boletim Escolar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Boletim Escolar</h1>
+            <p>Resultado acadêmico do aluno</p>
+        </header>
+
+        <!-- Identificação do aluno -->
+        <section class="identificacao">
+            <h2>Identificação do Aluno</h2>
+
+            <div class="dados-aluno">
+                <div>
+                    <strong>Nome do aluno:</strong>
+                    <span>Cauã Dalprá</span>
+                </div>
+
+                <div>
+                    <strong>Matrícula:</strong>
+                    <span>202600123</span>
+                </div>
+
+                <div>
+                    <strong>Turma:</strong>
+                    <span>2º Ano A</span>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="boletim">
+            <h2>Notas por Disciplina</h2>
+
+            <div class="tabela-container">
+                <table>
+                    <caption>
+                        Boletim escolar - Notas dos quatro bimestres
+                    </caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Disciplina</th>
+                            <th scope="col">1º Bimestre</th>
+                            <th scope="col">2º Bimestre</th>
+                            <th scope="col">3º Bimestre</th>
+                            <th scope="col">4º Bimestre</th>
+                            <th scope="col">Média Final</th>
+                            <th scope="col">Situação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">Português</th>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="nota-aprovada">7,5</td>
+                            <td class="nota-aprovada">9,0</td>
+                            <td class="nota-aprovada">8,5</td>
+                            <td class="media-aprovada">8,3</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Matemática</th>
+                            <td class="nota-reprovada">5,0</td>
+                            <td class="nota-aprovada">6,0</td>
+                            <td class="nota-aprovada">7,0</td>
+                            <td class="nota-aprovada">6,5</td>
+                            <td class="media-aprovada">6,1</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">História</th>
+                            <td class="nota-aprovada">7,0</td>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="nota-aprovada">7,5</td>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="media-aprovada">7,6</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Geografia</th>
+                            <td class="nota-reprovada">5,5</td>
+                            <td class="nota-reprovada">5,0</td>
+                            <td class="nota-aprovada">6,0</td>
+                            <td class="nota-reprovada">5,5</td>
+                            <td class="media-reprovada">5,5</td>
+                            <td>
+                                <span class="situacao recuperacao">
+                                    Recuperação
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Ciências</th>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="nota-aprovada">8,5</td>
+                            <td class="nota-aprovada">9,0</td>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="media-aprovada">8,4</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Inglês</th>
+                            <td class="nota-aprovada">7,0</td>
+                            <td class="nota-aprovada">6,5</td>
+                            <td class="nota-aprovada">8,0</td>
+                            <td class="nota-aprovada">7,5</td>
+                            <td class="media-aprovada">7,3</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">Educação Física</th>
+                            <td class="nota-aprovada">9,0</td>
+                            <td class="nota-aprovada">9,5</td>
+                            <td class="nota-aprovada">10,0</td>
+                            <td class="nota-aprovada">9,0</td>
+                            <td class="media-aprovada">9,4</td>
+                            <td>
+                                <span class="situacao aprovado">
+                                    Aprovado
+                                </span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        
+        <aside class="legenda">
+            <h2>Legenda</h2>
+
+            <div class="legenda-itens">
+                <span>
+                    <span class="cor verde"></span>
+                    Nota igual ou superior a 6
+                </span>
+
+                <span>
+                    <span class="cor vermelho"></span>
+                    Nota abaixo de 6
+                </span>
+            </div>
+        </aside>
+
+        <footer>
+            <p>Boletim Escolar &copy; 2026</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
